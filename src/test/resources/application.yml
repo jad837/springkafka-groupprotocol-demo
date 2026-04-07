@@ -1,0 +1,12 @@
+spring:
+  kafka:
+    streams:
+      application-id: simple-streams-consumer
+      properties:
+        default.key.serde: org.apache.kafka.common.serialization.Serdes$StringSerde
+        default.value.serde: org.apache.kafka.common.serialization.Serdes$StringSerde
+        commit.interval.ms: 1000
+      groupProtocol: streams
+    consumer:
+      auto-offset-reset: earliest
+
